@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="176" height="188" viewBox="0 0 88 94" role="img" aria-label="存档 01 · 提示词与接口" shape-rendering="crispEdges">
+<title>存档 01 · 提示词与接口</title><style>
+@keyframes rise {0%,95%,100%{transform:translateY(0);opacity:0}10%,70%{opacity:1}80%{transform:translateY(-9px);opacity:0}}
+@keyframes up{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+@keyframes led{0%,100%{opacity:1}50%{opacity:.32}}
+@keyframes beat{0%,100%{transform:scaleY(.4)}35%{transform:scaleY(1)}75%{transform:scaleY(.65)}}
+@keyframes seek{0%,100%{transform:translate(-2px,1px)}35%{transform:translate(3px,-1px)}65%{transform:translate(3px,-4px)}}
+
+@media (prefers-reduced-motion: reduce){ *{animation:none!important} }
+</style>
+
+<defs>
+<linearGradient id="body" x2="0" y2="1"><stop stop-color="#645d76"/><stop offset=".52" stop-color="#454053"/><stop offset="1" stop-color="#383042"/></linearGradient>
+<linearGradient id="glass" x2=".25" y2="1"><stop stop-color="#d9fd55"/><stop offset="1" stop-color="#95c926"/></linearGradient>
+<pattern id="matrix" width="3" height="3" patternUnits="userSpaceOnUse"><path fill="none" d="M3 0H0V3" stroke="#222c0d" stroke-width=".42" opacity=".25"/></pattern>
+</defs>
+<path d="M3 2h70v4h5v5h6v13h3v63h-4v4h-4v2H6v-3H2v-4H0V24h3Z" fill="#191424"/>
+<path d="M5 4h66v5h4v4h7v13h2v58h-3v4H6v-3H3V26h2Z" fill="url(#body)"/>
+<path d="M5 4h66v2H7v17H5zm0 22v57H3V26Z" fill="#a7a0b2"/>
+<path d="M4 85h78v3H4zM80 15h2v12h2v57h-3V28h-1z" fill="#31293c"/>
+<path stroke="#211c30" stroke-width="2" d="M5 10h10 M72 10H82"/><path stroke="#8c8799" d="M6 12h9M73 12H81"/><path stroke="#211c30" stroke-width="2" d="M5 15h10 M72 15H82"/><path stroke="#8c8799" d="M6 17h9M73 17H81"/><path stroke="#211c30" stroke-width="2" d="M5 20h10 M72 20H82"/><path stroke="#8c8799" d="M6 22h9M73 22H81"/>
+<path fill="#1a1822" d="M17 8h52v2h2v12H17v-2h-2V10h2Z"/>
+<path transform="translate(19 10) scale(1.88)" fill="#f8f5ed" d="M0 0h1v1h-1ZM1 0h1v1h-1ZM2 0h1v1h-1ZM0 1h1v1h-1ZM0 2h1v1h-1ZM1 2h1v1h-1ZM2 2h1v1h-1ZM2 3h1v1h-1ZM0 4h1v1h-1ZM1 4h1v1h-1ZM2 4h1v1h-1ZM5 0h1v1h-1ZM4 1h1v1h-1ZM6 1h1v1h-1ZM4 2h1v1h-1ZM5 2h1v1h-1ZM6 2h1v1h-1ZM4 3h1v1h-1ZM6 3h1v1h-1ZM4 4h1v1h-1ZM6 4h1v1h-1ZM8 0h1v1h-1ZM10 0h1v1h-1ZM8 1h1v1h-1ZM10 1h1v1h-1ZM8 2h1v1h-1ZM10 2h1v1h-1ZM8 3h1v1h-1ZM10 3h1v1h-1ZM9 4h1v1h-1ZM12 0h1v1h-1ZM13 0h1v1h-1ZM14 0h1v1h-1ZM12 1h1v1h-1ZM12 2h1v1h-1ZM13 2h1v1h-1ZM12 3h1v1h-1ZM12 4h1v1h-1ZM13 4h1v1h-1ZM14 4h1v1h-1ZM19 0h1v1h-1ZM20 0h1v1h-1ZM21 0h1v1h-1ZM19 1h1v1h-1ZM21 1h1v1h-1ZM19 2h1v1h-1ZM21 2h1v1h-1ZM19 3h1v1h-1ZM21 3h1v1h-1ZM19 4h1v1h-1ZM20 4h1v1h-1ZM21 4h1v1h-1ZM24 0h1v1h-1ZM23 1h1v1h-1ZM24 1h1v1h-1ZM24 2h1v1h-1ZM24 3h1v1h-1ZM23 4h1v1h-1ZM24 4h1v1h-1ZM25 4h1v1h-1Z"/>
+<rect x="9" y="26" width="69" height="52" rx="4" fill="#252134"/>
+<rect x="12" y="29" width="63" height="45" rx="2" fill="url(#glass)"/>
+<path d="M12 31H14V72H73V74H12Z" fill="#789922"/>
+<path d="M14 30h60v2H14z" fill="#f5ff9d"/>
+<g fill="#101c0b">
+<path d="M35 37h17v4H49v9h3v4h3v4h3v4h3v6H27v-6h3v-4h3v-4h3v-4h3v-9h-4Z"/>
+<path fill="#d9ff68" d="M42 41h4v11h3v4H38v-4h4Z"/>
+<path fill="#b1dc41" d="M36 56h3v3h-3zm9 6h3v3h-3zm6-4h3v3h-3z"/>
+<path fill="#edff92" d="M30 62h3v3h-3zm3-3h3v3h-3z"/>
+<path d="M28 43h4v4h-4Z" style="animation:rise 2s steps(6) infinite"/>
+<path d="M54 48h5v5h-5Z" style="animation:rise 2s steps(6) -1.2s infinite"/>
+<path fill="#526921" d="M55 36h3v3h-3Z"/>
+</g>
+<rect x="12" y="29" width="63" height="45" fill="url(#matrix)"/>
+<path d="M37 81h13v2h-3v2h-3v2h-1v-2h-3v-2h-3Z" fill="#201a2a"/>
+<path d="M9 80h3v4H9zm65 0h3v4h-3Z" fill="#9992a4"/>
+
+</svg>
